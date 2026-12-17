@@ -191,17 +191,6 @@ CREATE TABLE `users` (
   `verification_token` varchar(100) DEFAULT NULL,
   `created_at` timestamp NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
---
--- Dumping data for table `users`
---
-
-INSERT INTO `users` (`id`, `first_name`, `middle_name`, `last_name`, `birthdate`, `age`, `username`, `email`, `contact`, `address`, `password`, `role`, `email_verified`, `verification_token`, `created_at`) VALUES
-(1, 'System', NULL, 'Admin', NULL, NULL, 'Admin', 'admin@beautyproducts.com', NULL, NULL, '$2y$12$bQB0N5kZWhX5cvtOZZfSaut6WucvEM2e/V0C7ObPLQHT5ouBZXrtK', 'admin', 0, NULL, '2026-12-15 16:07:35'),
-(3, 'Lanie', 'E.', 'Clamohoy', '2005-12-18', NULL, 'laning', 'clamohoylanie960@gmail.com', '09705858987', 'Maralag Lapuyan', '$2y$12$rFC//V1k.TG22KjEP/qDPudruaupU9mTsT/OLFnEAlRH/g62yIsWa', 'staff', 0, NULL, '2026-12-16 04:24:05'),
-(4, 'aljean', 'R.', 'Bahibag', '2005-01-23', 21, 'lalay', 'bahibagaljean@gmail.com', '09705858987', 'Legarda 2 Dinas', '$2y$12$vvPbonXaWvE7bU6c47YtS.MTFyFSA3U0owvcmlS9jolRW.tf9QicW', 'customer', 0, NULL, '2026-12-16 04:35:44'),
-(5, 'Kezyme', 'E.', 'Balatero', '2005-11-03', 21, 'kzzme', 'balaterokezyme@gmail.com', '09122962356', 'Fatima San Miguel', '$2y$12$NwgugEbqOlsUpKHIg9z4TesyHgrhmYUL1ZONkimOkLU7HdBSZ2xMO', 'customer', 0, NULL, '2026-12-16 05:16:17');
-
 --
 -- Indexes for dumped tables
 --
