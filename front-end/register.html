@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Product - Create Account</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="form-page">
+
+<div class="form-box register">
+
+    <h1>Create Account</h1>
+    <p>Join Beauty Product and start shopping today 😊.</p>
+
+    <form action="../back-end/process_register.php" method="POST">
+
+        <label>Last Name</label>
+        <input type="text" name="last_name" required>
+
+        <label>First Name</label>
+        <input type="text" name="first_name" required>
+
+        <label>Middle Name</label>
+        <input type="text" name="middle_name" required>
+
+        <label>Birthdate</label>
+        <input type="date" name="birthdate" required>
+
+        <label>Age</label>
+        <input type="number" name="age" min="1" max="999"
+        placeholder="Enter Your Age"
+        oninput="this.value=this.value.slice(0,3)" required>
+
+        <label>Username</label>
+        <input type="text" name="username" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" required>
+
+        <label>Contact Number</label>
+        <input type="tel" name="contact"
+        placeholder="09XX XXX XXXX"
+        maxlength="11" minlength="11"
+        pattern="[0-9]{11}" inputmode="numeric"
+        oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,11)"
+        required>
+
+        <label>Address</label>
+        <input type="text" name="address" required>
+
+        <label>Password</label>
+        <input type="password" name="password"
+        minlength="6" required>
+
+        <label>Confirm Password</label>
+        <input type="password" name="confirm_password"
+        minlength="6" required>
+
+        <label>Join as:</label>
+
+        <label>
+            <input type="radio" name="role" value="Customer" checked>
+            Customer
+        </label>
+
+        <label>
+            <input type="radio" name="role" value="staff">
+            staff
+        </label>
+
+        <button type="submit">Create Account</button>
+
+    </form>
+
+    <p>Already have one?
+        <a href="login.html" class="link">Sign in →</a>
+    </p>
+
+</div>
+
+</body>
+</html>
